@@ -1,0 +1,6 @@
+{
+  "versao_atual": "2.0.6",
+  "obrigatoria": false,
+  "novidades": "Versão inicial com assinatura digital Ed25519 e Central de Custos.",
+  "url_instalador": ""
+}
