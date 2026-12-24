@@ -1,6 +1,6 @@
 {
-  "versao_atual": "2.0.6",
+  "versao_atual": "2.0.7",
   "obrigatoria": false,
-  "novidades": "Versão inicial com assinatura digital Ed25519 e Central de Custos.",
-  "url_instalador": ""
+  "url_instalador": "https://github.com/ulissesvitorioso-code/pdv-bordados-updates/releases/download/v2.0.7/Setup_PDV_Bordados_v2.0.7.exe",
+  "novidades": "• Cadastro de Contas & Bancos (Caixa Físico, Bradesco, Itaú, Mercado Pago, PagSeguro, C6 Bank e Santander) com saldo automático.\n• Filtro e destino por Conta Bancária no Financeiro, Despesas, Relatórios e Dashboard.\n• Importador automático de Nota Fiscal Eletrônica (-nfe.xml) e Extratos Bancários (.OFX e .CSV).\n• Contraste automático do Calendário e listas no Modo Claro.\n• Janela ampliada de Guia Rápido, Planos e Termos."
 }
