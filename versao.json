@@ -1,6 +1,6 @@
 {
-  "versao_atual": "2.0.8",
+  "versao_atual": "2.0.9",
   "obrigatoria": false,
-  "url_instalador": "https://github.com/ulissesvitorioso-code/pdv-bordados-updates/releases/download/v2.0.8/Setup_PDV_Bordados_v2.0.8.exe",
-  "novidades": "• Cadastro de Contas & Bancos (Caixa Físico, Bradesco, Itaú, Mercado Pago, PagSeguro, C6 Bank e Santander) com saldo automático.\n• Filtro e destino por Conta Bancária no Financeiro, Despesas, Relatórios e Dashboard.\n• Importador automático de Nota Fiscal Eletrônica (-nfe.xml) e Extratos Bancários (.OFX e .CSV).\n• Contraste automático do Calendário e listas no Modo Claro.\n• Janela ampliada de Guia Rápido, Planos e Termos."
+  "url_instalador": "https://github.com/ulissesvitorioso-code/pdv-bordados-updates/releases/download/v2.0.9/Setup_PDV_Bordados_v2.0.9.exe",
+  "novidades": "• Suporte Multi-PC em Rede Local (1, 2 ou 3 computadores compartilhando o mesmo banco de dados).\n• Chão de Fábrica & Máquinas: cadastro de máquinas/cabeçotes, cálculo de capacidade diária, quadro Kanban de produção e aviso direto no WhatsApp com PIX.\n• Orçamentos Rápidos & Desconto Progressivo: simulação pré-venda, proposta em PDF e conversão em Ordem PDV em 1 clique.\n• Nova Calculadora Prática de Custos: multi-linhas por cor do bordado, entretela e tecido Patch por m² do bastidor, cabeçotes automáticos e margem padrão de 90%.\n• Financeiro & Fiscal: contas futuras agendadas com alerta no Dashboard, transferência entre contas bancárias e opção Assumir ou Repassar taxa da maquininha.\n• Backup automático (.zip) ao encerrar o sistema."
 }
